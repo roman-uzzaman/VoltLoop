@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What We Buy — VoltLoop 3D PC Buyback &amp; IT Scrap Services</title>
+  <meta name="description" content="Explore all consumer and enterprise hardware categories VoltLoop buys: gaming PCs, MacBooks, Dell/HP servers, Cisco switches, monitors, and IT scrap." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="scrollProgress"></div>
+  <div class="top-banner">From One Laptop to Full Server Racks — Free Pickup &amp; Instant Cash Payout</div>
+  <div class="bg-grid-overlay"></div>
+  <div class="ambient-orb ambient-orb--emerald"></div>
+  <div class="ambient-orb ambient-orb--cyan"></div>
+
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__logo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+        <span>VoltLoop</span>
+        <span class="brand__tag">3D BUYBACK</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link active">What We Buy</a>
+        <a href="corporate.html" class="nav-link">Corporate ITAD</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle Light or Dark mode">
+          <span class="icon-sun"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></span>
+          <span class="icon-moon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+          <span class="theme-label">Light</span>
+        </button>
+        <a href="corporate.html#b2bEstimator" class="btn btn--secondary btn--sm">Bulk B2B</a>
+        <a href="quote.html" class="btn btn--gold btn--sm">Instant Quote</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="services.html" class="nav-link active">What We Buy</a>
+    <a href="corporate.html" class="nav-link">Corporate ITAD</a>
+    <a href="about.html" class="nav-link">About</a>
+    <a href="contact.html" class="nav-link">Contact</a>
+    <a href="quote.html" class="btn btn--gold" style="margin-top:0.5rem;">Get Instant Quote</a>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container hero__grid">
+        <div>
+          <div class="breadcrumbs"><a href="index.html">Home</a> <span>/</span> <span>What We Buy</span></div>
+          <span class="eyebrow">Hardware &amp; IT Scrap Catalog</span>
+          <h1 class="h1">Everything Tech We <span class="gradient-text">Buy &amp; Recycle</span></h1>
+          <p class="lead">Filter by consumer electronics, enterprise data center equipment, or bulk IT scrap. Click any card to jump straight to your valuation.</p>
+        </div>
+        <div class="stage-3d">
+          <div class="hero-frame-3d" data-tilt-max="8">
+            <img src="assets/images/consumer-buyback.svg" alt="Running gaming PC, laptop and console showcase" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="tab-group" role="tablist" aria-label="Hardware category filter">
+            <button class="tab-btn active" type="button" data-filter="all">All Hardware</button>
+            <button class="tab-btn" type="button" data-filter="consumer">Consumer &amp; Gaming</button>
+            <button class="tab-btn" type="button" data-filter="enterprise">Enterprise &amp; Servers</button>
+            <button class="tab-btn" type="button" data-filter="scrap">IT Scrap &amp; Parts</button>
+          </div>
+          <div class="search-box">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="text" id="serviceSearch" class="form-control" placeholder="Search RTX, MacBook, Dell, Cisco..." />
+          </div>
+        </div>
+
+        <div class="grid-3" id="servicesCatalog">
+          <article class="card reveal" data-category="consumer" data-tilt>
+            <span class="step-badge">Consumer &amp; Gaming</span>
+            <h3 class="h3">Custom Gaming PCs</h3>
+            <p style="color:var(--text-secondary);margin-top:0.5rem;font-size:0.93rem;">Full custom rigs, liquid-cooled builds, NZXT, Corsair, ASUS ROG, and MSI desktops with RTX 20/30/40/50 series or Radeon GPUs.</p>
+            <div class="tag-row"><span class="chip">RTX 4090 / 5080</span><span class="chip">Ryzen / Core i9</span></div>
+            <a href="quote.html?category=gaming-pc" class="btn btn--primary btn--sm">Estimate Gaming PC</a>
+          </article>
+
+          <article class="card reveal stagger-1" data-category="consumer" data-tilt>
+            <span class="step-badge">Consumer &amp; Gaming</span>
+            <h3 class="h3">MacBooks &amp; Business Laptops</h3>
+            <p style="color:var(--text-secondary);margin-top:0.5rem;font-size:0.93rem;">Apple MacBook Pro/Air (Intel &amp; M1–M4), Dell XPS &amp; Latitude, Lenovo ThinkPad, HP EliteBook, and gaming laptops.</p>
+            <div class="tag-row"><span class="chip">Single or 100+ Fleet</span><span class="chip">Instant Cash</span></div>
+            <a href="quote.html?category=laptop" class="btn btn--primary btn--sm">Estimate Laptop</a>
+          </article>
+
+          <article class="card reveal stagger-2" data-category="consumer" data-tilt>
+            <span class="step-badge">Consumer &amp; Gaming</span>
+            <h3 class="h3">Consoles, Handhelds &amp; Monitors</h3>
+            <p style="color:var(--text-secondary);margin-top:0.5rem;font-size:0.93rem;">PlayStation 5, PS5 Pro, Xbox Series X/S, Steam Deck, ASUS ROG Ally, and Samsung/LG/ASUS ultrawide &amp; OLED monitors.</p>
+            <div class="tag-row"><span class="chip">PS5 / Xbox</span><span class="chip">144Hz–360Hz</span></div>
+            <a href="quote.html?category=console" class="btn btn--primary btn--sm">Estimate Console</a>
+          </article>
+
+          <article class="card reveal" data-category="enterprise" data-tilt>
+            <span class="step-badge">Enterprise &amp; B2B</span>
+            <h3 class="h3">Rack, Blade &amp; Tower Servers</h3>
+            <p style="color:var(--text-secondary);margin-top:0.5rem;font-size:0.93rem;">Dell PowerEdge (R630–R760), HPE ProLiant (DL360/DL380 Gen9–Gen11), Lenovo ThinkSystem, and Cisco UCS servers.</p>
+            <div class="tag-row"><span class="chip">1U / 2U / 4U</span><span class="chip">De-Rack Included</span></div>
+            <a href="quote.html?category=server" class="btn btn--cyan btn--sm">Estimate Servers</a>
+          </article>
+
+          <article class="card reveal stagger-1" data-category="enterprise" data-tilt>
+            <span class="step-badge">Enterprise &amp; B2B</span>
+            <h3 class="h3">Switches, Routers &amp; Storage SAN</h3>
+            <p style="color:var(--text-secondary);margin-top:0.5rem;font-size:0.93rem;">Cisco Catalyst &amp; Nexus switches, Juniper, Aruba, FortiGate firewalls, NetApp/EMC storage arrays, and enterprise UPS racks.</p>
+            <div class="tag-row"><span class="chip">Cisco / Juniper</span><span class="chip">SAN / NAS</span></div>
+            <a href="quote.html?category=network" class="btn btn--cyan btn--sm">Estimate Networking</a>
+          </article>
+
+          <article class="card reveal stagger-2" data-category="enterprise" data-tilt>
+            <span class="step-badge">Enterprise &amp; B2B</span>
+            <h3 class="h3">Office Desktop &amp; Workstation Fleets</h3>
+            <p style="color:var(--text-secondary);margin-top:0.5rem;font-size:0.93rem;">Dell OptiPlex, Precision workstations, HP Z-Series, iMacs, dual-monitor desk setups, and conference room AV tech.</p>
+            <div class="tag-row"><span class="chip">10 to 2,000+ Units</span><span class="chip">VAT Invoice</span></div>
+            <a href="corporate.html#b2bEstimator" class="btn btn--cyan btn--sm">Bulk Fleet Calculator</a>
+          </article>
+
+          <article class="card reveal" data-category="scrap" data-tilt>
+            <span class="step-badge">IT Scrap &amp; Parts</span>
+            <h3 class="h3">GPUs, CPUs, RAM &amp; SSD Pulls</h3>
+            <p style="color:var(--text-secondary);margin-top:0.5rem;font-size:0.93rem;">Individual or bulk server/desktop components: NVIDIA/AMD graphics cards, Intel Xeon/Core processors, DDR4/DDR5 RAM, NVMe drives.</p>
+            <div class="tag-row"><span class="chip">Working or Pulls</span><span class="chip">Per-Lot Pricing</span></div>
+            <a href="quote.html?category=scrap" class="btn btn--secondary btn--sm">Estimate Parts Lot</a>
+          </article>
+
+          <article class="card reveal stagger-1" data-category="scrap" data-tilt>
+            <span class="step-badge">IT Scrap &amp; Parts</span>
+            <h3 class="h3">Faulty &amp; Non-Working Computers</h3>
+            <p style="color:var(--text-secondary);margin-top:0.5rem;font-size:0.93rem;">Dead motherboards, cracked-screen laptops, liquid-damaged units, and outdated office PCs bought for component recovery &amp; recycling.</p>
+            <div class="tag-row"><span class="chip">Any Condition</span><span class="chip">Zero-Landfill</span></div>
+            <a href="quote.html?category=scrap" class="btn btn--secondary btn--sm">Estimate Scrap Tech</a>
+          </article>
+
+          <article class="card reveal stagger-2" data-category="scrap" data-tilt>
+            <span class="step-badge">IT Scrap &amp; Parts</span>
+            <h3 class="h3">Server Room Cables, Racks &amp; E-Waste</h3>
+            <p style="color:var(--text-secondary);margin-top:0.5rem;font-size:0.93rem;">42U steel server cabinets, copper network cabling, power distribution units (PDUs), and palletized e-waste clearance.</p>
+            <div class="tag-row"><span class="chip">Free Warehouse Pickup</span><span class="chip">Eco Cert</span></div>
+            <a href="corporate.html" class="btn btn--secondary btn--sm">Book Clearance</a>
+          </article>
+        </div>
+
+        <div id="emptyCatalog" class="card" style="display:none;text-align:center;margin-top:2rem;">
+          <h3 class="h3">No matching hardware found</h3>
+          <p style="color:var(--text-secondary);margin-top:0.4rem;">Try another keyword or submit a custom quote request directly.</p>
+          <a href="quote.html" class="btn btn--gold btn--sm" style="margin-top:1rem;">Submit Custom Hardware</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom" style="border-top:none;padding-top:0;">
+        <span>&copy; 2026 VoltLoop IT Buyback (Demo Brand). All rights reserved.</span>
+        <span><a href="index.html">Home</a> • <a href="quote.html">Instant Quote</a> • <a href="corporate.html">Corporate ITAD</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="quote.html" class="floating-whatsapp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+    Instant Quote
+  </a>
+
+  <nav class="mobile-bottom-bar" aria-label="Mobile quick actions">
+    <a href="quote.html" class="btn btn--gold btn--sm">Get Quote</a>
+    <a href="corporate.html" class="btn btn--cyan btn--sm">Bulk B2B</a>
+    <a href="contact.html" class="btn btn--secondary btn--sm">Contact</a>
+  </nav>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

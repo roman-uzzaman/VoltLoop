@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Instant Quote Calculator — VoltLoop 3D IT Buyback</title>
+  <meta name="description" content="Calculate an instant valuation for your gaming PC, MacBook, corporate servers, switches, or IT scrap and schedule free doorstep pickup." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="scrollProgress"></div>
+  <div class="top-banner">From One Laptop to Full Server Racks — Free Pickup &amp; Instant Cash Payout</div>
+  <div class="bg-grid-overlay"></div>
+  <div class="ambient-orb ambient-orb--emerald"></div>
+  <div class="ambient-orb ambient-orb--cyan"></div>
+
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__logo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+        <span>VoltLoop</span>
+        <span class="brand__tag">3D BUYBACK</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link">What We Buy</a>
+        <a href="corporate.html" class="nav-link">Corporate ITAD</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle Light or Dark mode">
+          <span class="icon-sun"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></span>
+          <span class="icon-moon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+          <span class="theme-label">Light</span>
+        </button>
+        <a href="corporate.html#b2bEstimator" class="btn btn--secondary btn--sm">Bulk B2B</a>
+        <a href="quote.html" class="btn btn--gold btn--sm">Instant Quote</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="services.html" class="nav-link">What We Buy</a>
+    <a href="corporate.html" class="nav-link">Corporate ITAD</a>
+    <a href="about.html" class="nav-link">About</a>
+    <a href="contact.html" class="nav-link">Contact</a>
+    <a href="quote.html" class="btn btn--gold" style="margin-top:0.5rem;">Get Instant Quote</a>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumbs"><a href="index.html">Home</a> <span>/</span> <span>Instant Quote</span></div>
+        <span class="eyebrow"><span class="eyebrow-dot"></span> Live Valuation Engine</span>
+        <h1 class="h1">Get Your <span class="gradient-text">Instant Hardware Quote</span></h1>
+        <p class="lead" style="max-width:720px;">
+          Select your device category, performance tier, condition, and quantity to see your live estimated payout range and schedule free pickup.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container quote-shell">
+        <form id="quoteCalculatorForm" class="form-card reveal visible">
+          <div style="margin-bottom:2rem;">
+            <span class="step-badge">1. Device Category</span>
+            <h2 class="h3">What are you selling?</h2>
+            <div class="option-grid">
+              <button type="button" class="option-tile selected" data-qcat="gaming-pc">
+                <span class="option-tile__title">Gaming PC</span>
+                <span class="option-tile__sub">Custom &amp; Branded Rigs</span>
+              </button>
+              <button type="button" class="option-tile" data-qcat="laptop">
+                <span class="option-tile__title">Laptop / MacBook</span>
+                <span class="option-tile__sub">Consumer &amp; Business</span>
+              </button>
+              <button type="button" class="option-tile" data-qcat="server">
+                <span class="option-tile__title">Enterprise Server</span>
+                <span class="option-tile__sub">Rack / Blade / SAN</span>
+              </button>
+              <button type="button" class="option-tile" data-qcat="network">
+                <span class="option-tile__title">Network &amp; Switches</span>
+                <span class="option-tile__sub">Cisco / Juniper / UPS</span>
+              </button>
+              <button type="button" class="option-tile" data-qcat="console">
+                <span class="option-tile__title">Console &amp; Monitor</span>
+                <span class="option-tile__sub">PS5 / Xbox / OLED</span>
+              </button>
+              <button type="button" class="option-tile" data-qcat="scrap">
+                <span class="option-tile__title">IT Scrap &amp; Parts</span>
+                <span class="option-tile__sub">GPUs / Faulty / E-Waste</span>
+              </button>
+            </div>
+          </div>
+
+          <div style="margin-bottom:2rem;">
+            <span class="step-badge">2. Spec Tier</span>
+            <h2 class="h3">Choose closest hardware specification</h2>
+            <div class="option-grid" id="tierOptions"></div>
+          </div>
+
+          <div style="margin-bottom:2rem;">
+            <span class="step-badge">3. Condition &amp; Quantity</span>
+            <div class="option-grid" style="grid-template-columns:repeat(2,1fr);">
+              <button type="button" class="option-tile selected" data-qcond="mint">
+                <span class="option-tile__title">Like New / Mint</span>
+                <span class="option-tile__sub">Flawless cosmetics, 100% functional</span>
+              </button>
+              <button type="button" class="option-tile" data-qcond="good">
+                <span class="option-tile__title">Good Condition</span>
+                <span class="option-tile__sub">Normal light wear, works perfectly</span>
+              </button>
+              <button type="button" class="option-tile" data-qcond="fair">
+                <span class="option-tile__title">Fair / Minor Issue</span>
+                <span class="option-tile__sub">Weak battery, scuffs, or missing drive</span>
+              </button>
+              <button type="button" class="option-tile" data-qcond="scrap">
+                <span class="option-tile__title">Faulty / For Parts &amp; Scrap</span>
+                <span class="option-tile__sub">Won't boot, broken screen, or legacy</span>
+              </button>
+            </div>
+
+            <div class="form-group" style="margin-top:1.35rem;">
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <label class="form-label" for="qtySlider">Quantity / Lot Size</label>
+                <span class="mono" id="qtyValue" style="color:var(--emerald-bright);font-weight:600;">1 Unit</span>
+              </div>
+              <input type="range" id="qtySlider" min="1" max="100" value="1" style="accent-color:#10b981;cursor:pointer;" />
+              <small style="color:var(--text-muted);">5+ units unlock +4% bulk bonus; 20+ units unlock +8% corporate bonus.</small>
+            </div>
+          </div>
+
+          <div>
+            <span class="step-badge">4. Pickup &amp; Payout Details</span>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="sellerName">Full Name / Company *</label>
+                <input type="text" id="sellerName" class="form-control" placeholder="e.g. Tariq Al Mansoori" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="sellerPhone">Phone / WhatsApp *</label>
+                <input type="tel" id="sellerPhone" class="form-control" placeholder="+971 50 123 4567" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="pickupCity">Pickup Emirate / Area</label>
+                <select id="pickupCity" class="form-control">
+                  <option value="Dubai">Dubai (Same-Day Available)</option>
+                  <option value="Abu Dhabi">Abu Dhabi (24h Pickup)</option>
+                  <option value="Sharjah">Sharjah (Same-Day Available)</option>
+                  <option value="Ajman / Northern Emirates">Ajman &amp; Northern Emirates</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="payoutMethod">Preferred Payout Method</label>
+                <select id="payoutMethod" class="form-control">
+                  <option value="Instant Cash at Pickup">Instant Cash at Pickup</option>
+                  <option value="Instant UAE Bank Transfer">Instant UAE Bank Transfer</option>
+                  <option value="Corporate Cheque + VAT Invoice">Corporate Cheque + VAT Invoice</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="deviceNotes">Exact Model / CPU / GPU / RAM Specs (Optional)</label>
+              <textarea id="deviceNotes" rows="3" class="form-control" placeholder="e.g. Ryzen 7 7800X3D, RTX 4070 Super, 32GB DDR5, 1TB NVMe — original box available"></textarea>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="photoUpload">Attach Hardware Photos (Optional, up to 4)</label>
+              <input type="file" id="photoUpload" class="form-control" accept="image/*" multiple />
+              <div id="photoPreviewList" class="tag-row" style="margin-bottom:0;"></div>
+            </div>
+
+            <button type="submit" class="btn btn--gold btn--lg" style="width:100%;">
+              Lock In Estimate &amp; Schedule Free Pickup
+            </button>
+
+            <div id="quoteTicketResult" class="ticket-box" style="display:none;"></div>
+          </div>
+        </form>
+
+        <aside class="conic-card-wrap reveal stagger-1 visible" style="position:sticky;top:calc(var(--nav-height) + 1.5rem);">
+          <div class="estimate-panel" style="position:static;border:none;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;">
+              <span class="eyebrow" style="margin:0;">Estimated Payout</span>
+              <button type="button" id="currencyToggle" class="tab-btn" style="padding:0.3rem 0.7rem;font-size:0.76rem;">Switch to USD ($)</button>
+            </div>
+
+            <div class="estimate-price" id="liveEstimatePrice">AED 2,300 – AED 3,800</div>
+            <p style="font-size:0.86rem;color:var(--text-secondary);margin-bottom:1.25rem;">
+              Preliminary market valuation. Exact final offer confirmed within 10 minutes of technician inspection.
+            </p>
+
+            <div class="summary-line"><span>Category</span><span id="sumCategory">Custom Gaming PC</span></div>
+            <div class="summary-line"><span>Spec Tier</span><span id="sumTier">Mid-High</span></div>
+            <div class="summary-line"><span>Condition</span><span id="sumCondition">Like New / Mint</span></div>
+            <div class="summary-line"><span>Quantity</span><span id="sumQty">1 Unit</span></div>
+            <div class="summary-line" style="border-bottom:none;"><span>Pickup Fee</span><span style="color:var(--emerald-bright);font-weight:600;">FREE (AED 0)</span></div>
+
+            <div style="margin-top:1.5rem;padding-top:1.25rem;border-top:1px solid var(--border-subtle);">
+              <div style="font-weight:700;font-size:0.9rem;margin-bottom:0.65rem;">Recent Quotes in This Browser</div>
+              <div id="recentQuotesBox"></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom" style="border-top:none;padding-top:0;">
+        <span>&copy; 2026 VoltLoop IT Buyback (Demo Brand). All rights reserved.</span>
+        <span><a href="index.html">Back to Home</a> • <a href="corporate.html">Corporate ITAD</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="mobile-bottom-bar" aria-label="Mobile quick actions">
+    <a href="index.html" class="btn btn--secondary btn--sm">Home</a>
+    <a href="corporate.html" class="btn btn--cyan btn--sm">Bulk B2B</a>
+    <a href="contact.html" class="btn btn--primary btn--sm">Contact</a>
+  </nav>
+
+  <script src="js/main.js"></script>
+  <script src="js/quote.js"></script>
+</body>
+</html>

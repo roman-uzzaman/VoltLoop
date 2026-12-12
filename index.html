@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VoltLoop 3D — Instant Cash for Gaming PCs, Laptops &amp; Enterprise IT Scrap</title>
+  <meta name="description" content="Sell your gaming PC, MacBook, corporate laptops, servers, and IT scrap for instant cash or bank transfer. Free 24-hour doorstep pickup and certified data wiping." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="scrollProgress"></div>
+  <div class="top-banner">From One Laptop to Full Server Racks — Free Pickup &amp; Instant Cash Payout</div>
+  <div class="bg-grid-overlay"></div>
+  <div class="ambient-orb ambient-orb--emerald"></div>
+  <div class="ambient-orb ambient-orb--cyan"></div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__logo">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        </span>
+        <span>VoltLoop</span>
+        <span class="brand__tag">3D BUYBACK</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="services.html" class="nav-link">What We Buy</a>
+        <a href="corporate.html" class="nav-link">Corporate ITAD</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle Light or Dark mode" aria-pressed="false">
+          <span class="icon-sun">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          </span>
+          <span class="icon-moon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </span>
+          <span class="theme-label">Light</span>
+        </button>
+        <a href="corporate.html#b2bEstimator" class="btn btn--secondary btn--sm">Bulk B2B</a>
+        <a href="quote.html" class="btn btn--gold btn--sm">Instant Quote</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" class="nav-link active">Home</a>
+    <a href="services.html" class="nav-link">What We Buy</a>
+    <a href="corporate.html" class="nav-link">Corporate ITAD</a>
+    <a href="about.html" class="nav-link">About</a>
+    <a href="contact.html" class="nav-link">Contact</a>
+    <a href="quote.html" class="btn btn--gold" style="margin-top:0.5rem;">Get Instant Quote</a>
+  </div>
+
+  <main>
+    <!-- Hero Section with Interactive Particle Canvas & 3D Running PC Scene -->
+    <section class="hero">
+      <canvas id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="container hero__grid">
+        <div class="reveal visible">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Live 24-Hour Pickup • Dubai, Abu Dhabi &amp; Sharjah
+          </div>
+          <h1 class="h1">
+            Turn Used PCs &amp; Enterprise IT Into <span class="gradient-text">Instant Cash</span>
+          </h1>
+          <p class="lead">
+            Upgrade your custom RTX gaming PC, sell office laptops, or liquidate entire server racks. VoltLoop pairs live transparent valuations with free doorstep collection and NIST 800-88 certified data wiping.
+          </p>
+
+          <div class="hero__cta-row">
+            <a href="quote.html" class="btn btn--gold btn--lg">
+              Get My Cash Offer
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="corporate.html" class="btn btn--cyan btn--lg">
+              Bulk &amp; Corporate ITAD
+            </a>
+          </div>
+
+          <div class="hero__trust-pills">
+            <span class="trust-pill">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              One Device or 500+ Units
+            </span>
+            <span class="trust-pill">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              Certified Data Destruction
+            </span>
+            <span class="trust-pill">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+              Free Doorstep Collection
+            </span>
+          </div>
+        </div>
+
+        <!-- 3D Interactive Running Computer Showcase -->
+        <div class="stage-3d reveal stagger-2 visible">
+          <div class="hero-frame-3d" data-tilt-max="9">
+            <img src="assets/images/hero-hardware.svg" alt="Live running 3D gaming PC with spinning fans, animated monitor diagnostics, and running laptop" />
+          </div>
+
+          <div class="floating-badge floating-badge--top">
+            <div class="badge-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <div>
+              <div class="badge-label">Payout Speed</div>
+              <div class="badge-value">Instant On-Spot</div>
+            </div>
+          </div>
+
+          <div class="floating-badge floating-badge--bottom">
+            <div class="badge-icon badge-icon--cyan">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <div class="badge-label">Live Diagnostics</div>
+              <div class="badge-value">Active 3D Test Lab</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Supported Brands Marquee -->
+    <div class="marquee" aria-label="Supported hardware brands">
+      <div class="marquee__track">
+        <div class="marquee__item"><span>◆</span> Apple MacBook</div>
+        <div class="marquee__item"><span>◆</span> Dell PowerEdge &amp; XPS</div>
+        <div class="marquee__item"><span>◆</span> HPE ProLiant Servers</div>
+        <div class="marquee__item"><span>◆</span> Lenovo ThinkPad</div>
+        <div class="marquee__item"><span>◆</span> ASUS ROG &amp; MSI</div>
+        <div class="marquee__item"><span>◆</span> NVIDIA RTX GPUs</div>
+        <div class="marquee__item"><span>◆</span> Cisco &amp; Juniper</div>
+        <div class="marquee__item"><span>◆</span> Bulk IT Scrap Lots</div>
+        <div class="marquee__item"><span>◆</span> Apple MacBook</div>
+        <div class="marquee__item"><span>◆</span> Dell PowerEdge &amp; XPS</div>
+        <div class="marquee__item"><span>◆</span> HPE ProLiant Servers</div>
+        <div class="marquee__item"><span>◆</span> Lenovo ThinkPad</div>
+        <div class="marquee__item"><span>◆</span> ASUS ROG &amp; MSI</div>
+        <div class="marquee__item"><span>◆</span> NVIDIA RTX GPUs</div>
+        <div class="marquee__item"><span>◆</span> Cisco &amp; Juniper</div>
+        <div class="marquee__item"><span>◆</span> Bulk IT Scrap Lots</div>
+      </div>
+    </div>
+
+    <!-- Animated Stats Strip -->
+    <section class="stats-bar">
+      <div class="container stats-grid">
+        <div class="reveal">
+          <div class="stat-item__num" data-count="18400" data-suffix="+">0</div>
+          <div class="stat-item__label">PCs, Servers &amp; Devices Bought</div>
+        </div>
+        <div class="reveal stagger-1">
+          <div class="stat-item__num" data-count="24" data-suffix=" hrs">0</div>
+          <div class="stat-item__label">Express Free Doorstep Pickup</div>
+        </div>
+        <div class="reveal stagger-2">
+          <div class="stat-item__num" data-prefix="AED " data-count="14" data-suffix="M+">0</div>
+          <div class="stat-item__label">Paid Out to Sellers &amp; Companies</div>
+        </div>
+        <div class="reveal stagger-3">
+          <div class="stat-item__num" data-count="99.8" data-decimals="1" data-suffix="%">0</div>
+          <div class="stat-item__label">Verified Seller Satisfaction</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Offer 3D Card + Running Laptop Interactive Spotlight -->
+    <section class="section">
+      <div class="container hero__grid">
+        <div class="stage-3d reveal">
+          <span class="eyebrow">Interactive Quick Estimator</span>
+          <h2 class="h2">Live Laptop &amp; Rig <span class="gradient-text">Benchmark Desk</span></h2>
+          <p class="lead" style="margin-bottom:1.5rem;">
+            Send your specs in 20 seconds or check your live hardware value. Our team evaluates single personal laptops and full corporate pallet loads with zero guesswork.
+          </p>
+          <div class="hero-frame-3d" data-tilt-max="8">
+            <img src="assets/images/laptop-running.svg" alt="Animated running laptop performing active hardware benchmark" />
+          </div>
+        </div>
+
+        <!-- Conic-Gradient Animated 3D Quick-Offer Widget -->
+        <div class="conic-card-wrap reveal stagger-1">
+          <form id="heroQuickForm" class="quick-offer-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;">
+              <h3 class="h3">Get Your Fast Offer</h3>
+              <span class="chip">60-Sec Valuation</span>
+            </div>
+
+            <div class="seg-tabs" role="tablist">
+              <button type="button" class="seg-btn active" data-mode="single">One Device</button>
+              <button type="button" class="seg-btn" data-mode="bulk">Bulk Stock</button>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="quickCategory">What are you selling?</label>
+              <select id="quickCategory" class="form-control">
+                <option value="gaming-pc">Custom / Branded Gaming PC</option>
+                <option value="laptop">Laptop / MacBook / Ultrabook</option>
+                <option value="server">Enterprise Rack / Blade Server</option>
+                <option value="network">Switches, Routers &amp; Storage</option>
+                <option value="console">PS5 / Xbox / Gaming Monitor</option>
+                <option value="scrap">Mixed Office IT &amp; Scrap Lot</option>
+              </select>
+            </div>
+
+            <div class="form-group" id="quickQtyGroup" style="display:none;">
+              <label class="form-label" for="quickQty">Estimated Quantity (Units)</label>
+              <input type="number" id="quickQty" class="form-control" min="2" value="15" />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="quickName">Your Name *</label>
+                <input type="text" id="quickName" class="form-control" placeholder="e.g. Tariq" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="quickPhone">WhatsApp / Phone *</label>
+                <input type="tel" id="quickPhone" class="form-control" placeholder="+971 50 ..." required />
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn--gold btn--lg" style="width:100%;">
+              Calculate Instant Payout
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Choose What You Want to Sell (10-Card 3D Grid) -->
+    <section class="section section--soft" id="choose-sell">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> 10 Hardware Categories</span>
+          <h2 class="h2">Choose What You Want to <span class="gradient-text">Sell</span></h2>
+          <p class="lead">Select any hardware category below to jump straight to the equipment enquiry form with your category pre-selected.</p>
+        </div>
+
+        <div class="sell-grid-5" id="sellChoiceGrid">
+          <button type="button" class="card sell-card reveal" data-tilt data-sell-cat="Gaming PCs">
+            <div>
+              <div class="card-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><circle cx="12" cy="14" r="3"/><line x1="9" y1="6" x2="15" y2="6"/></svg>
+              </div>
+              <h3 class="h3" style="font-size:1.08rem;">Gaming PCs</h3>
+              <p style="color:var(--text-secondary);font-size:0.84rem;margin-top:0.35rem;">Custom RTX rigs, ROG, MSI, Alienware &amp; liquid-cooled builds.</p>
+            </div>
+            <div class="sell-card__foot"><span>Select Category</span><span>&rarr;</span></div>
+          </button>
+
+          <button type="button" class="card sell-card reveal stagger-1" data-tilt data-sell-cat="Desktop Computers">
+            <div>
+              <div class="card-icon card-icon--cyan">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </div>
+              <h3 class="h3" style="font-size:1.08rem;">Desktop Computers</h3>
+              <p style="color:var(--text-secondary);font-size:0.84rem;margin-top:0.35rem;">iMacs, All-in-Ones, OptiPlex &amp; Precision workstations.</p>
+            </div>
+            <div class="sell-card__foot"><span>Select Category</span><span>&rarr;</span></div>
+          </button>
+
+          <button type="button" class="card sell-card reveal stagger-2" data-tilt data-sell-cat="Laptops & MacBooks">
+            <div>
+              <div class="card-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><line x1="2" y1="20" x2="22" y2="20"/></svg>
+              </div>
+              <h3 class="h3" style="font-size:1.08rem;">Laptops &amp; MacBooks</h3>
+              <p style="color:var(--text-secondary);font-size:0.84rem;margin-top:0.35rem;">MacBook M1–M4, ThinkPad, Dell XPS &amp; gaming laptops.</p>
+            </div>
+            <div class="sell-card__foot"><span>Select Category</span><span>&rarr;</span></div>
+          </button>
+
+          <button type="button" class="card sell-card reveal stagger-3" data-tilt data-sell-cat="Gaming Consoles">
+            <div>
+              <div class="card-icon card-icon--cyan">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="4"/><line x1="6" y1="12" x2="10" y2="12"/><line x1="8" y1="10" x2="8" y2="14"/><circle cx="16" cy="11" r="1"/><circle cx="18" cy="13" r="1"/></svg>
+              </div>
+              <h3 class="h3" style="font-size:1.08rem;">Gaming Consoles</h3>
+              <p style="color:var(--text-secondary);font-size:0.84rem;margin-top:0.35rem;">PS5, PS5 Pro, Xbox Series X/S, Steam Deck &amp; ROG Ally.</p>
+            </div>
+            <div class="sell-card__foot"><span>Select Category</span><span>&rarr;</span></div>
+          </button>
+
+          <button type="button" class="card sell-card reveal" data-tilt data-sell-cat="Graphics Cards">
+            <div>
+              <div class="card-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="8" cy="12" r="2.5"/><circle cx="15" cy="12" r="2.5"/></svg>
+              </div>
+              <h3 class="h3" style="font-size:1.08rem;">Graphics Cards</h3>
+              <p style="color:var(--text-secondary);font-size:0.84rem;margin-top:0.35rem;">NVIDIA RTX 30/40/50 series &amp; AMD Radeon RX GPUs.</p>
+            </div>
+            <div class="sell-card__foot"><span>Select Category</span><span>&rarr;</span></div>
+          </button>
+
+          <button type="button" class="card sell-card reveal stagger-1" data-tilt data-sell-cat="Computer Parts">
+            <div>
+              <div class="card-icon card-icon--cyan">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3"/></svg>
+              </div>
+              <h3 class="h3" style="font-size:1.08rem;">Computer Parts</h3>
+              <p style="color:var(--text-secondary);font-size:0.84rem;margin-top:0.35rem;">Intel/AMD CPUs, motherboards, DDR4/DDR5 RAM &amp; NVMe SSDs.</p>
+            </div>
+            <div class="sell-card__foot"><span>Select Category</span><span>&rarr;</span></div>
+          </button>
+
+          <button type="button" class="card sell-card reveal stagger-2" data-tilt data-sell-cat="Monitors">
+            <div>
+              <div class="card-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+              </div>
+              <h3 class="h3" style="font-size:1.08rem;">Monitors</h3>
+              <p style="color:var(--text-secondary);font-size:0.84rem;margin-top:0.35rem;">OLED, ultrawide curved &amp; 144Hz–360Hz esports displays.</p>
+            </div>
+            <div class="sell-card__foot"><span>Select Category</span><span>&rarr;</span></div>
+          </button>
+
+          <button type="button" class="card sell-card reveal stagger-3" data-tilt data-sell-cat="Servers & Networking">
+            <div>
+              <div class="card-icon card-icon--cyan">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+              </div>
+              <h3 class="h3" style="font-size:1.08rem;">Servers &amp; Networking</h3>
+              <p style="color:var(--text-secondary);font-size:0.84rem;margin-top:0.35rem;">Dell PowerEdge, HPE ProLiant, Cisco switches &amp; SAN racks.</p>
+            </div>
+            <div class="sell-card__foot"><span>Select Category</span><span>&rarr;</span></div>
+          </button>
+
+          <button type="button" class="card sell-card reveal" data-tilt data-sell-cat="Office IT Equipment">
+            <div>
+              <div class="card-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+              </div>
+              <h3 class="h3" style="font-size:1.08rem;">Office IT Equipment</h3>
+              <p style="color:var(--text-secondary);font-size:0.84rem;margin-top:0.35rem;">Company workstation fleets, docks, printers &amp; AV gear.</p>
+            </div>
+            <div class="sell-card__foot"><span>Select Category</span><span>&rarr;</span></div>
+          </button>
+
+          <button type="button" class="card sell-card reveal stagger-1" data-tilt data-sell-cat="Bulk IT Inventory">
+            <div>
+              <div class="card-icon card-icon--cyan">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+              </div>
+              <h3 class="h3" style="font-size:1.08rem;">Bulk IT Inventory</h3>
+              <p style="color:var(--text-secondary);font-size:0.84rem;margin-top:0.35rem;">Warehouse pallets, container loads &amp; mixed IT scrap lots.</p>
+            </div>
+            <div class="sell-card__foot"><span>Select Category</span><span>&rarr;</span></div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dual-Track 3D Cards (Consumer + Enterprise) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">Two Specialized Tracks</span>
+          <h2 class="h2">Built for <span class="gradient-text">Gamers, Individuals &amp; Enterprises</span></h2>
+          <p class="lead">Combining rapid consumer PC/laptop buyback with compliant B2B server &amp; IT scrap liquidation.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card track-card reveal" data-tilt data-tilt-max="6">
+            <div>
+              <div class="track-card__img">
+                <img src="assets/images/consumer-buyback.svg" alt="Animated running gaming desktop, laptop and console" />
+              </div>
+              <span class="step-badge" style="margin-top:1.35rem;">Individuals &amp; Gamers</span>
+              <h3 class="h3">Sell Gaming PCs, Laptops &amp; Consoles</h3>
+              <p style="color:var(--text-secondary);margin-top:0.55rem;">
+                Skip unreliable classifieds and time-wasters. Get a transparent valuation online and instant cash at your doorstep.
+              </p>
+              <ul class="check-list">
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Custom Gaming Rigs (RTX 30 / 40 / 50 Series) &amp; GPUs</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> MacBooks, Gaming Laptops, Ultrabooks &amp; Monitors</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> PS5, Xbox Series X, Steam Deck &amp; Parts</li>
+              </ul>
+            </div>
+            <div style="display:flex;gap:0.75rem;flex-wrap:wrap;">
+              <a href="quote.html?category=gaming-pc" class="btn btn--primary">Sell Personal Tech</a>
+              <a href="services.html" class="btn btn--secondary">Browse Catalog</a>
+            </div>
+          </article>
+
+          <article class="card track-card reveal stagger-1" data-tilt data-tilt-max="6">
+            <div>
+              <div class="track-card__img">
+                <img src="assets/images/enterprise-it.svg" alt="Running server rack with blinking LEDs and NIST data wipe shield" />
+              </div>
+              <span class="step-badge" style="margin-top:1.35rem;">B2B &amp; Data Centers</span>
+              <h3 class="h3">Corporate IT Liquidation &amp; Scrap Buyer</h3>
+              <p style="color:var(--text-secondary);margin-top:0.55rem;">
+                Decommissioning a data center or refreshing 200 office workstations? Our crew handles de-racking, pallets, and certified data wiping.
+              </p>
+              <ul class="check-list">
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Dell PowerEdge, HPE ProLiant, Cisco UCS &amp; SAN Arrays</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Bulk Office Laptops, Desktops, Switches &amp; IT Scrap</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> NIST 800-88 Certificates &amp; UAE VAT Invoicing</li>
+              </ul>
+            </div>
+            <div style="display:flex;gap:0.75rem;flex-wrap:wrap;">
+              <a href="corporate.html" class="btn btn--cyan">Explore Corporate ITAD</a>
+              <a href="quote.html?category=server" class="btn btn--secondary">Price Bulk Fleet</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Photo Quick Banner -->
+        <div class="photo-band reveal" style="margin-top:2.75rem;">
+          <div>
+            <h3 class="h3" style="font-size:1.5rem;color:#ffffff;">Send 3 Photos. Get Your Offer in 10 Minutes.</h3>
+            <p style="color:rgba(255,255,255,0.86);margin-top:0.35rem;font-size:0.95rem;">Attach photos directly inside our Instant Quote page for custom builds, laptops, or warehouse IT pallets.</p>
+          </div>
+          <a href="quote.html" class="btn btn--gold">Upload Photos &amp; Get Quote</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-Step Process -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">4-Step Transparent Workflow</span>
+          <h2 class="h2">How Selling With VoltLoop Works</h2>
+        </div>
+
+        <div class="grid-4">
+          <div class="card reveal" data-tilt>
+            <span class="step-badge">01</span>
+            <h3 class="h3">Submit Specs</h3>
+            <p style="color:var(--text-secondary);margin-top:0.55rem;font-size:0.92rem;">Use our live 3D calculator or upload photos of your PC, laptop, or server lot.</p>
+          </div>
+          <div class="card reveal stagger-1" data-tilt>
+            <span class="step-badge">02</span>
+            <h3 class="h3">Instant Valuation</h3>
+            <p style="color:var(--text-secondary);margin-top:0.55rem;font-size:0.92rem;">See real-time market ranges immediately or receive a formal B2B fleet offer.</p>
+          </div>
+          <div class="card reveal stagger-2" data-tilt>
+            <span class="step-badge">03</span>
+            <h3 class="h3">Free Pickup &amp; Wipe</h3>
+            <p style="color:var(--text-secondary);margin-top:0.55rem;font-size:0.92rem;">Our tech arrives at your door, verifies specs, and wipes drives securely.</p>
+          </div>
+          <div class="card reveal stagger-3" data-tilt>
+            <span class="step-badge">04</span>
+            <h3 class="h3">Cash on Spot</h3>
+            <p style="color:var(--text-secondary);margin-top:0.55rem;font-size:0.92rem;">Get instant cash, bank transfer, or corporate settlement on completion.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tell Us About Your Equipment (Detailed Home Enquiry Form) -->
+    <section class="section section--soft" id="tell-equipment">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> Detailed Hardware Valuation</span>
+          <h2 class="h2">Tell Us About Your <span class="gradient-text">Equipment</span></h2>
+          <p class="lead">Share your specs, condition, and photos below to receive a customized buying offer and schedule free pickup.</p>
+        </div>
+
+        <div class="conic-card-wrap reveal" style="max-width:940px;margin:0 auto;">
+          <form id="homeEquipmentForm" class="form-card" style="border:none;border-radius:calc(var(--radius-xl) - 2px);">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="eqSellerType">Seller Type</label>
+                <select id="eqSellerType" class="form-control">
+                  <option value="Individual Seller">Individual Seller</option>
+                  <option value="Business / Office">Business / Office</option>
+                  <option value="IT Manager / Enterprise">IT Manager / Enterprise</option>
+                  <option value="Wholesale / Warehouse">Wholesale / Warehouse</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="eqCategory">Equipment Category</label>
+                <select id="eqCategory" class="form-control">
+                  <option value="Gaming PCs">Gaming PCs</option>
+                  <option value="Desktop Computers">Desktop Computers</option>
+                  <option value="Laptops & MacBooks">Laptops &amp; MacBooks</option>
+                  <option value="Gaming Consoles">Gaming Consoles</option>
+                  <option value="Graphics Cards">Graphics Cards</option>
+                  <option value="Computer Parts">Computer Parts</option>
+                  <option value="Monitors">Monitors</option>
+                  <option value="Servers & Networking">Servers &amp; Networking</option>
+                  <option value="Office IT Equipment">Office IT Equipment</option>
+                  <option value="Bulk IT Inventory">Bulk IT Inventory</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="eqBrand">Brand *</label>
+                <input type="text" id="eqBrand" class="form-control" placeholder="e.g. Apple, Dell, ASUS, HP, Lenovo" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="eqModel">Model *</label>
+                <input type="text" id="eqModel" class="form-control" placeholder="e.g. MacBook Pro M3, PowerEdge R740, Custom Rig" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="eqSpecs">Specifications (CPU / GPU / RAM / Storage)</label>
+                <input type="text" id="eqSpecs" class="form-control" placeholder="e.g. Core i9, RTX 4080, 32GB RAM, 1TB NVMe" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="eqCondition">Condition</label>
+                <select id="eqCondition" class="form-control">
+                  <option value="Like New / Mint">Like New / Mint</option>
+                  <option value="Good (Normal Wear)">Good (Normal Wear)</option>
+                  <option value="Fair / Minor Issues">Fair / Minor Issues</option>
+                  <option value="Faulty / For Parts & Scrap">Faulty / For Parts &amp; Scrap</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="eqQty">Quantity</label>
+                <input type="number" id="eqQty" class="form-control" min="1" value="1" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="eqExpectedPrice">Expected Price in AED (Optional)</label>
+                <input type="text" id="eqExpectedPrice" class="form-control" placeholder="e.g. AED 3,500" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="eqEmirate">Emirate</label>
+                <select id="eqEmirate" class="form-control">
+                  <option value="Dubai">Dubai</option>
+                  <option value="Abu Dhabi">Abu Dhabi</option>
+                  <option value="Sharjah">Sharjah</option>
+                  <option value="Ajman">Ajman</option>
+                  <option value="Ras Al Khaimah">Ras Al Khaimah</option>
+                  <option value="Fujairah">Fujairah</option>
+                  <option value="Umm Al Quwain">Umm Al Quwain</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="eqArea">Area / Location</label>
+                <input type="text" id="eqArea" class="form-control" placeholder="e.g. Business Bay, Al Quoz, Musaffah" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="eqFullName">Full Name *</label>
+                <input type="text" id="eqFullName" class="form-control" placeholder="Your full name" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="eqPhone">Phone Number *</label>
+                <input type="tel" id="eqPhone" class="form-control" placeholder="+971 50 000 0000" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="eqWhatsapp">WhatsApp Number *</label>
+                <input type="tel" id="eqWhatsapp" class="form-control" placeholder="+971 50 000 0000" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="eqEmail">Email Address</label>
+                <input type="email" id="eqEmail" class="form-control" placeholder="you@example.com" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="eqDetails">Additional Details (Box, Warranty, Accessories, Notes)</label>
+              <textarea id="eqDetails" rows="3" class="form-control" placeholder="Mention original charger, invoice, warranty status, or bulk pallet details..."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="eqPhotos">Upload Photos of Your Equipment (Multiple Allowed)</label>
+              <input type="file" id="eqPhotos" class="form-control" accept="image/*" multiple />
+              <div id="homePhotoPreview" class="photo-thumb-grid"></div>
+            </div>
+
+            <label class="checkbox-row">
+              <input type="checkbox" id="eqAgree" required />
+              <span>I confirm I own or am authorized to sell this equipment and agree to receive a buying offer from VoltLoop.</span>
+            </label>
+
+            <button type="submit" class="btn btn--gold btn--lg" style="width:100%;">
+              GET MY BUYING OFFER
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+
+            <div id="homeEquipmentResult" class="ticket-box" style="display:none;"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">Frequently Asked Questions</span>
+          <h2 class="h2">Clear Answers Before You Sell</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button class="faq-trigger" type="button">
+              <span>How fast do I get paid after submitting a quote?</span>
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="faq-body">
+              <div class="faq-body__inner">
+                For Dubai, Sharjah, and Abu Dhabi, we offer same-day or next-day pickup. As soon as our technician completes a 10-minute hardware check at your doorstep, we pay instantly via cash or bank transfer.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button">
+              <span>What happens to sensitive data on my PCs or corporate servers?</span>
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="faq-body">
+              <div class="faq-body__inner">
+                Personal devices are formatted in front of you. Corporate clients receive NIST 800-88 / DoD multi-pass wiping or physical drive shredding with serialized Certificates of Data Destruction.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button">
+              <span>Do you buy faulty computers, broken laptops, or IT scrap lots?</span>
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="faq-body">
+              <div class="faq-body__inner">
+                Yes! We buy faulty laptops, non-booting desktops, dead GPUs, legacy servers, and mixed office IT scrap for parts recovery and certified zero-landfill recycling.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA Banner -->
+    <section class="section section--compact">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div>
+            <span class="eyebrow">Ready to Cash Out?</span>
+            <h2 class="h2">Get Your Hardware Valued in 60 Seconds</h2>
+            <p class="lead" style="margin-top:0.5rem;">Free pickup, transparent pricing, and instant payout—from one gaming PC to 500 office workstations.</p>
+          </div>
+          <div style="display:flex;gap:0.85rem;flex-wrap:wrap;">
+            <a href="quote.html" class="btn btn--gold btn--lg">Launch Quote Calculator</a>
+            <a href="contact.html" class="btn btn--secondary btn--lg">Schedule Callback</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="brand">
+            <span class="brand__logo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+            <span>VoltLoop</span>
+          </a>
+          <p style="color:var(--text-secondary);font-size:0.92rem;margin-top:1rem;max-width:300px;">
+            Modern 3D consumer PC buyback &amp; certified corporate IT asset disposition across Dubai, Abu Dhabi, and Sharjah.
+          </p>
+        </div>
+        <div>
+          <div class="footer__title">Platform</div>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">What We Buy</a></li>
+            <li><a href="quote.html">Instant Quote Calculator</a></li>
+            <li><a href="corporate.html">Corporate ITAD</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__title">Company</div>
+          <ul class="footer__links">
+            <li><a href="about.html">About &amp; Sustainability</a></li>
+            <li><a href="contact.html">Pickup Hubs &amp; Contact</a></li>
+            <li><a href="corporate.html#security">Data Security Compliance</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__title">Demo Contact Desk</div>
+          <ul class="footer__links">
+            <li><a href="tel:+971500000000">+971 50 000 0000 (Demo)</a></li>
+            <li><a href="mailto:quotes@voltloop.demo">quotes@voltloop.demo</a></li>
+            <li><span style="color:var(--text-muted);font-size:0.88rem;">Al Quoz Industrial Area 3, Dubai, UAE</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2026 VoltLoop IT Buyback (Demo Brand). All rights reserved.</span>
+        <span>Light &amp; Dark Mode • NIST 800-88 Compliant</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="quote.html" class="floating-whatsapp" aria-label="Quick Sell Estimate">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+    Instant Quote
+  </a>
+
+  <nav class="mobile-bottom-bar" aria-label="Mobile quick actions">
+    <a href="quote.html" class="btn btn--gold btn--sm">Get Quote</a>
+    <a href="corporate.html" class="btn btn--cyan btn--sm">Bulk B2B</a>
+    <a href="contact.html" class="btn btn--secondary btn--sm">Contact</a>
+  </nav>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
