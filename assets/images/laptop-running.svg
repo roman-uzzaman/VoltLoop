@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" fill="none">
+  <defs>
+    <linearGradient id="lbg" x1="0" y1="0" x2="560" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070C17"/>
+      <stop offset="100%" stop-color="#0E1B33"/>
+    </linearGradient>
+    <linearGradient id="lglow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#FFC83D"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="340" rx="18" fill="url(#lbg)"/>
+  <circle cx="280" cy="170" r="145" fill="#22D3EE" opacity="0.1"/>
+
+  <!-- Running Sleek Laptop in 3D Perspective -->
+  <g transform="translate(80, 48)">
+    <!-- Screen -->
+    <rect x="44" y="0" width="312" height="186" rx="14" fill="#111C31" stroke="#475569" stroke-width="2.5"/>
+    <rect x="56" y="12" width="288" height="162" rx="7" fill="#040812"/>
+    <!-- Animated Live Desktop App -->
+    <rect x="72" y="26" width="256" height="20" rx="4" fill="#0E192E"/>
+    <circle cx="84" cy="36" r="3.5" fill="#EF4444"/>
+    <circle cx="95" cy="36" r="3.5" fill="#F59E0B"/>
+    <circle cx="106" cy="36" r="3.5" fill="#10B981"/>
+    <text x="122" y="39" fill="#94A3B8" font-family="monospace" font-size="9">SYSTEM BENCHMARK: ACTIVE</text>
+
+    <!-- Live Moving Code & Graph -->
+    <rect x="74" y="58" width="124" height="96" rx="7" fill="#091324" stroke="#1E293B"/>
+    <rect x="86" y="72" width="84" height="6" rx="3" fill="#34D399"/>
+    <rect x="86" y="88" width="96" height="6" rx="3" fill="#22D3EE">
+      <animate attributeName="width" values="35;100;35" dur="2.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="86" y="104" width="68" height="6" rx="3" fill="#334155"/>
+    <rect x="86" y="120" width="90" height="6" rx="3" fill="#A855F7">
+      <animate attributeName="width" values="25;92;25" dur="1.9s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="86" y="136" width="7" height="10" fill="#34D399">
+      <animate attributeName="opacity" values="1;0;1" dur="0.7s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Right Ring Gauge -->
+    <g transform="translate(264, 106)">
+      <circle cx="0" cy="0" r="38" stroke="#1E293B" stroke-width="8"/>
+      <circle cx="0" cy="0" r="38" stroke="#34D399" stroke-width="8" stroke-dasharray="180 240" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="-20" y="4" fill="#F8FAFC" font-family="monospace" font-size="12" font-weight="bold">98%</text>
+    </g>
+
+    <!-- 3D Keyboard Base -->
+    <path d="M10 188 H390 L368 232 H32 Z" fill="#1E293B" stroke="#475569" stroke-width="2"/>
+    <rect x="52" y="196" width="296" height="16" rx="3" fill="#0B1322"/>
+    <rect x="52" y="196" width="296" height="3" rx="1.5" fill="url(#lglow)">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="165" y="217" width="70" height="10" rx="3" fill="#0F172A"/>
+  </g>
+</svg>

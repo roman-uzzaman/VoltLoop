@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 560" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="820" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060B16"/>
+      <stop offset="50%" stop-color="#0C172B"/>
+      <stop offset="100%" stop-color="#071522"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="rgbSweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <radialGradient id="glowCenter" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#06B6D4" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#060911" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="820" height="560" rx="22" fill="url(#bgGrad)"/>
+  <circle cx="420" cy="280" r="270" fill="url(#glowCenter)"/>
+
+  <!-- 3D Perspective Floor Grid -->
+  <g stroke="#1E293B" stroke-width="1" opacity="0.65">
+    <path d="M40 470 H780 M80 500 H740 M120 530 H700"/>
+    <path d="M180 440 L90 550 M300 440 L250 550 M410 440 V550 M520 440 L570 550 M640 440 L730 550"/>
+  </g>
+
+  <!-- Live Data Bus Traces -->
+  <g stroke="#1E293B" stroke-width="2">
+    <path d="M50 110 H165 L205 150 H300"/>
+    <path d="M770 400 H630 L590 360 H490"/>
+    <path d="M80 390 H190 L220 360"/>
+  </g>
+  <circle r="4.5" fill="#34D399" filter="url(#neonGlow)">
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M50 110 H165 L205 150 H300"/>
+  </circle>
+  <circle r="4.5" fill="#22D3EE" filter="url(#neonGlow)">
+    <animateMotion dur="3.6s" repeatCount="indefinite" path="M770 400 H630 L590 360 H490"/>
+  </circle>
+
+  <!-- 3D Gaming PC Tower (Running with Spinning Fans & RGB Flow) -->
+  <g transform="translate(85, 95)">
+    <!-- 3D Side Depth -->
+    <polygon points="185,12 220,32 220,342 185,322" fill="#0A1222" stroke="#334155" stroke-width="1.5"/>
+    <!-- Front Glass Chassis -->
+    <rect x="0" y="0" width="185" height="322" rx="16" fill="#0F172A" stroke="#334155" stroke-width="2"/>
+    <rect x="16" y="18" width="153" height="240" rx="11" fill="#050A14" stroke="#1E293B" stroke-width="1.5"/>
+
+    <!-- Top Dual RGB Fans Spinning -->
+    <g transform="translate(60, 72)">
+      <circle cx="0" cy="0" r="27" fill="#0B1324" stroke="#22D3EE" stroke-width="2"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="1.4s" repeatCount="indefinite"/>
+        <path d="M-20 0 Q0 -12 20 0 Q0 12 -20 0 Z" fill="#22D3EE" opacity="0.55"/>
+        <path d="M0 -20 Q12 0 0 20 Q-12 0 0 -20 Z" fill="#34D399" opacity="0.55"/>
+      </g>
+      <circle cx="0" cy="0" r="6" fill="#F8FAFC"/>
+    </g>
+    <g transform="translate(125, 72)">
+      <circle cx="0" cy="0" r="27" fill="#0B1324" stroke="#34D399" stroke-width="2"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="1.4s" repeatCount="indefinite"/>
+        <path d="M-20 0 Q0 -12 20 0 Q0 12 -20 0 Z" fill="#34D399" opacity="0.55"/>
+        <path d="M0 -20 Q12 0 0 20 Q-12 0 0 -20 Z" fill="#22D3EE" opacity="0.55"/>
+      </g>
+      <circle cx="0" cy="0" r="6" fill="#F8FAFC"/>
+    </g>
+
+    <!-- GPU with Animated Power Strip & Dual GPU Fans -->
+    <rect x="26" y="128" width="133" height="44" rx="7" fill="#17233A" stroke="#10B981" stroke-width="1.5"/>
+    <rect x="34" y="136" width="117" height="6" rx="3" fill="url(#rgbSweep)" filter="url(#neonGlow)">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="1.8s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="66" cy="156" r="10" stroke="#34D399" stroke-width="1.5" stroke-dasharray="4 3">
+      <animateTransform attributeName="transform" type="rotate" from="0 66 156" to="360 66 156" dur="0.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="118" cy="156" r="10" stroke="#22D3EE" stroke-width="1.5" stroke-dasharray="4 3">
+      <animateTransform attributeName="transform" type="rotate" from="0 118 156" to="360 118 156" dur="0.9s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- RAM Sticks Pulsing -->
+    <rect x="130" y="34" width="6" height="30" rx="2" fill="#34D399"><animate attributeName="opacity" values="0.4;1;0.4" dur="1.2s" repeatCount="indefinite"/></rect>
+    <rect x="140" y="34" width="6" height="30" rx="2" fill="#22D3EE"><animate attributeName="opacity" values="1;0.4;1" dur="1.2s" repeatCount="indefinite"/></rect>
+
+    <!-- Bottom PSU & Live Temp Readout -->
+    <rect x="24" y="192" width="137" height="48" rx="8" fill="#0E1729"/>
+    <text x="36" y="213" fill="#34D399" font-family="monospace" font-size="11" font-weight="bold">GPU: 48°C • OK</text>
+    <rect x="36" y="222" width="90" height="6" rx="3" fill="#1E293B"/>
+    <rect x="36" y="222" width="66" height="6" rx="3" fill="url(#emeraldGrad)">
+      <animate attributeName="width" values="52;78;52" dur="2.8s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Front Power Led Bar -->
+    <rect x="20" y="280" width="145" height="9" rx="4.5" fill="#1E293B"/>
+    <rect x="20" y="280" width="92" height="9" rx="4.5" fill="url(#rgbSweep)" filter="url(#neonGlow)"/>
+  </g>
+
+  <!-- Main Running 3D Monitor / Workstation Display (Center-Right) -->
+  <g transform="translate(335, 85)">
+    <!-- Monitor Stand -->
+    <path d="M165 245 H225 L245 292 H145 Z" fill="#1E293B" stroke="#334155"/>
+    <rect x="120" y="292" width="150" height="12" rx="6" fill="#334155"/>
+    <!-- Monitor Frame -->
+    <rect x="0" y="0" width="390" height="248" rx="16" fill="#0F172A" stroke="#475569" stroke-width="2.5"/>
+    <rect x="14" y="14" width="362" height="214" rx="8" fill="#040811"/>
+
+    <!-- Live Running OS / Benchmark Screen -->
+    <!-- Top Bar -->
+    <rect x="26" y="26" width="338" height="24" rx="5" fill="#0D1729"/>
+    <circle cx="40" cy="38" r="4" fill="#EF4444"/>
+    <circle cx="53" cy="38" r="4" fill="#F59E0B"/>
+    <circle cx="66" cy="38" r="4" fill="#10B981"/>
+    <text x="86" y="42" fill="#94A3B8" font-family="monospace" font-size="10">voltloop_diag_v4.exe — RUNNING</text>
+
+    <!-- Animated Audio / CPU Equalizer Bars -->
+    <g transform="translate(30, 68)">
+      <rect x="0" y="0" width="150" height="96" rx="8" fill="#0A1323" stroke="#1E293B"/>
+      <text x="12" y="20" fill="#22D3EE" font-family="monospace" font-size="10">LIVE HARDWARE LOAD</text>
+      <rect x="14" y="68" width="14" height="18" rx="2" fill="#10B981">
+        <animate attributeName="height" values="18;48;22;52;18" dur="1.5s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="68;38;64;34;68" dur="1.5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="34" y="54" width="14" height="32" rx="2" fill="#34D399">
+        <animate attributeName="height" values="32;54;20;44;32" dur="1.2s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="54;32;66;42;54" dur="1.2s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="54" y="40" width="14" height="46" rx="2" fill="#22D3EE">
+        <animate attributeName="height" values="46;24;55;30;46" dur="1.7s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="40;62;31;56;40" dur="1.7s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="74" y="58" width="14" height="28" rx="2" fill="#34D399">
+        <animate attributeName="height" values="28;50;36;18;28" dur="1.3s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="58;36;50;68;58" dur="1.3s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="94" y="46" width="14" height="40" rx="2" fill="#22D3EE">
+        <animate attributeName="height" values="40;56;26;48;40" dur="1.6s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="46;30;60;38;46" dur="1.6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="114" y="60" width="14" height="26" rx="2" fill="#A855F7">
+        <animate attributeName="height" values="26;44;52;22;26" dur="1.4s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="60;42;34;64;60" dur="1.4s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Animated Waveform & Code Terminal -->
+    <g transform="translate(192, 68)">
+      <rect x="0" y="0" width="168" height="96" rx="8" fill="#0A1323" stroke="#1E293B"/>
+      <text x="12" y="20" fill="#34D399" font-family="monospace" font-size="10">&gt; SCANNING SPECS...</text>
+      <rect x="12" y="32" width="110" height="6" rx="3" fill="#1E293B"/>
+      <rect x="12" y="32" width="75" height="6" rx="3" fill="#34D399">
+        <animate attributeName="width" values="20;135;90;135" dur="2.5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="12" y="48" width="95" height="6" rx="3" fill="#334155"/>
+      <rect x="12" y="62" width="128" height="6" rx="3" fill="#334155"/>
+      <!-- Blinking Cursor -->
+      <rect x="12" y="76" width="8" height="11" fill="#22D3EE">
+        <animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Bottom Scrolling Ticker Inside Monitor -->
+    <rect x="30" y="176" width="330" height="36" rx="7" fill="#0B1526" stroke="#10B981" stroke-opacity="0.4"/>
+    <text x="44" y="199" fill="#F8FAFC" font-family="monospace" font-size="12" font-weight="bold">INSTANT OFFER READY: AED 4,850 • FREE PICKUP</text>
+  </g>
+
+  <!-- Running Laptop Foreground (Bottom-Right) -->
+  <g transform="translate(430, 345)">
+    <rect x="24" y="0" width="248" height="145" rx="12" fill="#111A2E" stroke="#475569" stroke-width="2"/>
+    <rect x="34" y="10" width="228" height="125" rx="6" fill="#050A14"/>
+    <!-- Moving Progress Bar on Laptop -->
+    <rect x="50" y="28" width="100" height="9" rx="4.5" fill="url(#emeraldGrad)"/>
+    <rect x="50" y="48" width="188" height="8" rx="4" fill="#1E293B"/>
+    <rect x="50" y="48" width="80" height="8" rx="4" fill="#22D3EE">
+      <animate attributeName="width" values="30;188;30" dur="3s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Live Moving Sine/Stock Line -->
+    <polyline points="50,108 82,92 114,102 146,78 178,86 210,64 240,70" stroke="#34D399" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <animate attributeName="stroke-dasharray" values="0,300;300,0" dur="2.6s" repeatCount="indefinite"/>
+    </polyline>
+    <!-- Keyboard Base with Subtle Glow -->
+    <path d="M0 147 H296 L278 168 H18 Z" fill="#1E293B" stroke="#475569" stroke-width="1.5"/>
+    <rect x="65" y="153" width="166" height="4" rx="2" fill="url(#rgbSweep)" opacity="0.8"/>
+  </g>
+</svg>
